@@ -1,0 +1,3 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/muniraajmerwala30/2septbackendrepo2025.git
